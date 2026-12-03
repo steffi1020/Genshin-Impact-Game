@@ -21,4 +21,4 @@
 - [x] 檢查 `.gitignore`、敏感資訊與暫存檔，必要的 HTML、CSS、JavaScript、圖片與音樂均未排除。
 - [x] 在桌面專案建立獨立的 `main` 根提交，包含 65 個目前檔案。
 - [x] 連接 GitHub 帳戶 `steffi1020`；本機 `origin` 已準備指向該帳戶預定的新 Repository，舊遠端改名保留為 `legacy-origin`。
-- [ ] 建立私人 `Genshin-Impact-Game` Repository、推送 `main` 並核對遠端檔案。GitHub 連線工具沒有建立 Repository 功能；網頁登入交接因頁面載入 Google 登入來源而被自動審核拒絕，尚待使用者明確授權。現在沒有遠端 Repository，也沒有上傳或部署。
+- [x] 建立私人 `steffi1020/Genshin-Impact-Game` Repository，推送 `main`。GitHub 遠端目錄確認 65 個檔案（其中素材 41 個），入口、樣式、腳本、背景音樂與三張結局 CG 均存在；本機與遠端提交一致。未部署網站。公開部署前仍須完成素材授權檢查。
