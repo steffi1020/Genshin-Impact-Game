@@ -4,6 +4,16 @@
 
 非官方、非營利的英語學習視覺小說。玩家從琴的辦公室出發，加入調查小隊，成為阿貝多的研究助手。英文對話、中文意向選擇與英文造句融入研究室、圖書館、雪山及正式任職考核。依阿貝多好感與遊戲內英文學習表現，可進入四種結局。
 
+## Portfolio｜技術摘要
+
+- **Modular web application:** HTML/CSS/JavaScript; independent modules for narrative, learning, state, save data and UI.
+- **Data-driven interaction:** structured story nodes, question bank, affection/learning score logic and four endings.
+- **Client-side persistence:** three manual save slots, autosave, achievements, learning records and CSV export using browser storage.
+- **Quality assurance:** Node.js built-in test runner, GitHub Actions workflow, and checks for branching, scoring, save data and asset paths.
+- **Deployment:** static website architecture, with no server-side model inference or paid API required.
+
+本作為非官方英語學習課程作品，適合展示前端互動、資料結構、模組化開發與測試。原始碼 repository 目前為私人；公開展示仍須確認素材授權。
+
 ## 遊玩方式
 
 直接雙擊 `index.html` 即可開啟，不需要安裝 Node.js、npm 或啟動後端。若瀏覽器對 `file://` 儲存有限制，請改用本機靜態伺服器開啟；不同來源的 localStorage 不會自動同步。
@@ -34,7 +44,7 @@ node --test tests/*.test.cjs
 
 ## 靜態部署
 
-GitHub Pages：將整個專案推送到 Repository，於 Settings → Pages 選擇從分支根目錄部署。Render Static Site：連接 Repository，Build Command 留空，Publish Directory 設為 `.`。素材、`index.html`、`data/`、`js/`、`css/` 必須一起上傳。部署前先完成素材授權檢查。本專案目前未建立遠端 Repository，也未公開部署。
+GitHub Pages：將整個專案推送到 Repository，於 Settings → Pages 選擇從分支根目錄部署。Render Static Site：連接 Repository，Build Command 留空，Publish Directory 設為 `.`。素材、`index.html`、`data/`、`js/`、`css/` 必須一起上傳。部署前先完成素材授權檢查。目前已建立私人 GitHub repository；本次文件整理未重新驗證外部部署的即時可用性。
 
 ## 素材與聲明
 
